@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\dangnhapnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\dangnhapnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\dangnhapquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\dangnhapquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\dangnhapquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\dangnhapquanly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\quanlycafenew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\quanlycafenew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|c:\\users\\toiye\\downloads\\quanlycafenew\\quanlycafenew\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\luachondangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\luachondangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\dangnhapnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\dangnhapnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|c:\\users\\toiye\\downloads\\quanlycafenew\\quanlycafenew\\luachondangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\luachondangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\quanlycafenew\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C5A3926-C886-47FC-BAD6-1FB0F26D080A}|QuanLyCafeNew\\QuanLyCafeNew.csproj|solutionrelative:quanlycafenew\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\NhanVien.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\NhanVien.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:36:01.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\Program.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Program.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:43:19.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Menu.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\Menu.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Menu.cs [Design]",
+              "RelativeToolTip": "QuanLyCafeNew\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:27:07.961Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuanLyCafeNew.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\QuanLyCafeNew.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\QuanLyCafeNew.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\QuanLyCafeNew.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\QuanLyCafeNew.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:46:56.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DangNhapNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:24:43.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DangNhapQuanLy.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapQuanLy.cs [Design]",
+              "RelativeToolTip": "QuanLyCafeNew\\DangNhapQuanLy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:40:51.789Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DangNhapQuanLy.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\DangNhapQuanLy.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAApwCkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:24:34.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LuaChonDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "RelativeToolTip": "QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:46:35.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\App.config",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\App.config",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\App.config",
+              "RelativeToolTip": "QuanLyCafeNew\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-02T05:47:24.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LuaChonDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\LuaChonDangNhap.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\LuaChonDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyCafeNew\\LuaChonDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:44:21.414Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DangNhapNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\DangNhapNhanVien.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\DangNhapNhanVien.cs [Design]",
+              "RelativeToolTip": "QuanLyCafeNew\\DangNhapNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:13:04.553Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Form1.cs",
+              "RelativeDocumentMoniker": "QuanLyCafeNew\\Form1.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\QuanLyCafeNew\\QuanLyCafeNew\\Form1.cs [Design]",
+              "RelativeToolTip": "QuanLyCafeNew\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:38:45.168Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
