@@ -31,6 +31,16 @@ namespace QuanLyCafeNew
         [StringLength(512)]
         public string HinhAnh { get; set; }
 
+        [StringLength(50)]
+        public string SizeSP { get; set; }        
+
+        public int? TonKhoSP { get; set; }      
+
+        public int? DaBanSP { get; set; }         
+
+        [StringLength(50)]
+        public string TrangThaiSP { get; set; }
+
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ChiTietHoaDon> ChiTietHoaDons { get; set; }
 

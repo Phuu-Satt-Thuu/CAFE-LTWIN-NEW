@@ -46,7 +46,7 @@ namespace QuanLyCafeNew
 
                         this.Hide();
 
-                        Menu frm = new Menu();
+                        frmMain frm = new frmMain(nhanVien.TenNV);
 
                         frm.ShowDialog();
                         this.Close();

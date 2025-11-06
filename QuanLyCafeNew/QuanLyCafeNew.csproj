@@ -74,11 +74,35 @@
       <DependentUpon>DangNhapQuanLy.cs</DependentUpon>
     </Compile>
     <Compile Include="DoUong.cs" />
-    <Compile Include="Form1.cs">
+    <Compile Include="frmAddNV.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="frmAddNV.Designer.cs">
+      <DependentUpon>frmAddNV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddSP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddSP.Designer.cs">
+      <DependentUpon>frmAddSP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditNV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditNV.Designer.cs">
+      <DependentUpon>frmEditNV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditSP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditSP.Designer.cs">
+      <DependentUpon>frmEditSP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
     </Compile>
     <Compile Include="HoaDon.cs" />
     <Compile Include="KhachHang.cs" />
@@ -100,11 +124,38 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="QuanLyCafeNew.cs" />
+    <Compile Include="UC_QuanLyNhanVien.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_QuanLyNhanVien.Designer.cs">
+      <DependentUpon>UC_QuanLyNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_QuanLySanPham.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_QuanLySanPham.Designer.cs">
+      <DependentUpon>UC_QuanLySanPham.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="DangNhapNhanVien.resx">
       <DependentUpon>DangNhapNhanVien.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="DangNhapQuanLy.resx">
       <DependentUpon>DangNhapQuanLy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddNV.resx">
+      <DependentUpon>frmAddNV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddSP.resx">
+      <DependentUpon>frmAddSP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditNV.resx">
+      <DependentUpon>frmEditNV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditSP.resx">
+      <DependentUpon>frmEditSP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="LuaChonDangNhap.resx">
       <DependentUpon>LuaChonDangNhap.cs</DependentUpon>
@@ -122,6 +173,12 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="UC_QuanLyNhanVien.resx">
+      <DependentUpon>UC_QuanLyNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_QuanLySanPham.resx">
+      <DependentUpon>UC_QuanLySanPham.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -141,6 +198,18 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\logocafe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trash-icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconstack.io - %28Eye Off%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rectangle-icon-full.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
