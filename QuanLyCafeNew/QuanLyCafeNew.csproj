@@ -211,6 +211,15 @@
   <ItemGroup>
     <None Include="Resources\rectangle-icon-full.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconstack.io - %28Edit 03%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PTINT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconstack.io - %28Printer Regular%29.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
     <PropertyGroup>

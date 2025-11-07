@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Entity;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -87,12 +88,14 @@ namespace QuanLyCafeNew
 
             colMaNV.DataPropertyName = "MaNV";
             colTenNV.DataPropertyName = "TenNV";
-            colSDT.DataPropertyName = "SDT";
+            colBirth.DataPropertyName = "NgaySinh";
             colDiaChi.DataPropertyName = "DiaChi";
+            
+            colSDT.DataPropertyName = "SDT";
             colChucVu.DataPropertyName = "ChucVu";
-            colGioLam.DataPropertyName = "GioLam";
-            colSoHD.DataPropertyName = "SoHoaDon";
-            colTrangThai.DataPropertyName = "TrangThai";
+            colEmail.DataPropertyName = "Email";
+            colLuong.DataPropertyName = "Luong";
+        
             colSua.Text = "✎";
             colSua.UseColumnTextForButtonValue = true;
 
@@ -114,18 +117,105 @@ namespace QuanLyCafeNew
                     {
                         nv.MaNV,
                         nv.TenNV,
-                        nv.SDT,
+                        nv.NgaySinh,
                         nv.DiaChi,
+                        nv.SDT,
                         nv.ChucVu,
-                        GioLam = $"{nv.GioBatDau:hh\\:mm} - {nv.GioKetThuc:hh\\:mm}",
-                        nv.SoHoaDon,
-                        nv.TrangThai
+                        nv.Email,
+                        nv.Luong,
+                        nv.TenNganHang,
+                        nv.SoTaiKhoanNH,
+                        nv.TenTaiKhoan
                     })
                     .ToList();
 
                 databaseNhanVien.DataSource = null;
                 databaseNhanVien.AutoGenerateColumns = false;
                 databaseNhanVien.DataSource = ds;
+            }
+        }
+
+        private void txtSearchNV_TextChanged(object sender, EventArgs e)
+        {
+            LocNhanVien();
+        }
+
+        private void cbBoxFillNV_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            LocNhanVien();
+        }
+        private void LocNhanVien()
+        {
+            string keyword = txtSearchNV.Text.Trim().ToLower();
+            string filter = cbBoxFillNV.SelectedItem?.ToString();
+
+            using (var db = new QuanLyCafeNew())
+            {
+                var ds = db.NhanViens
+                    .Select(nv => new
+                    {
+                        nv.MaNV,
+                        nv.TenNV,
+                        nv.NgaySinh,
+                        nv.DiaChi,
+                        nv.SDT,
+                        nv.ChucVu,
+                        nv.Email,
+                        nv.Luong
+                    })
+                    .ToList();
+
+                // Nếu có nhập từ khóa thì lọc theo loại được chọn
+                if (!string.IsNullOrEmpty(keyword))
+                {
+                    if (string.IsNullOrEmpty(filter) || filter == "Tất cả")
+                    {
+                        // Không lọc -> tìm trong tất cả các trường
+                        ds = ds.Where(x =>
+                            x.MaNV.ToLower().Contains(keyword) ||
+                            x.TenNV.ToLower().Contains(keyword) ||
+                            x.ChucVu.ToLower().Contains(keyword)
+                        ).ToList();
+                    }
+                    else if (filter == "Mã nhân viên")
+                    {
+                        ds = ds.Where(x => x.MaNV.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Tên nhân viên")
+                    {
+                        ds = ds.Where(x => x.TenNV.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Chức vụ")
+                    {
+                        ds = ds.Where(x => x.ChucVu.ToLower().Contains(keyword)).ToList();
+                    }
+                }
+
+                databaseNhanVien.DataSource = null;
+                databaseNhanVien.DataSource = ds;
+            }
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            DialogResult result = MessageBox.Show(
+                "Bạn có chắc muốn đăng xuất không?",
+                "Xác nhận",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (result == DialogResult.Yes)
+            {
+                Form parentForm = this.FindForm();
+
+                if (parentForm != null)
+                {
+                    parentForm.Hide();
+                    LuaChonDangNhap f = new LuaChonDangNhap();
+                    f.Show();
+                    f.FormClosed += (s, args) => parentForm.Close();
+                }
             }
         }
     }

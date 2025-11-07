@@ -33,7 +33,7 @@ namespace QuanLyCafeNew
         }
         private void frmMain_Load(object sender, EventArgs e)
         {
-            lblNameAdmin.Text = _tenDangNhap;
+            
             LoadUserControl(new UC_QuanLyNhanVien());
 
             
@@ -104,5 +104,9 @@ namespace QuanLyCafeNew
             }
         }
 
+        private void splitContainer2_SplitterMoved(object sender, SplitterEventArgs e)
+        {
+
+        }
     }
 }

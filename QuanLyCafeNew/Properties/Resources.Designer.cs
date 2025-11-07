@@ -83,6 +83,16 @@ namespace QuanLyCafeNew.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconstack_io____Edit_03_ {
+            get {
+                object obj = ResourceManager.GetObject("iconstack.io - (Edit 03)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconstack_io____Eye_Off_ {
             get {
                 object obj = ResourceManager.GetObject("iconstack.io - (Eye Off)", resourceCulture);
@@ -93,9 +103,29 @@ namespace QuanLyCafeNew.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconstack_io____Printer_Regular_ {
+            get {
+                object obj = ResourceManager.GetObject("iconstack.io - (Printer Regular)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap logocafe {
             get {
                 object obj = ResourceManager.GetObject("logocafe", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap PTINT {
+            get {
+                object obj = ResourceManager.GetObject("PTINT", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -3,240 +3,362 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Printing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.IO;
 
 namespace QuanLyCafeNew
 {
     public partial class UC_QuanLySanPham : UserControl
     {
         QuanLyCafeNew db = new QuanLyCafeNew();
+        Bitmap memoryImage;
+
         public UC_QuanLySanPham()
         {
             InitializeComponent();
         }
         private void LoadSanPham()
         {
-            fLayoutSanPham.Controls.Clear();
-
-            var listSP = from sp in db.DoUongs
-                         join loai in db.LoaiDoUongs on sp.MaLoai equals loai.MaLoai
-                         select new
-                         {
-                             sp.MaDU,
-                             sp.TenDU,
-                             sp.DonGia,
-                             sp.HinhAnh,
-                             sp.SizeSP,
-                             sp.TonKhoSP,
-                             sp.DaBanSP,
-                             sp.TrangThaiSP,
-                             loai.TenLoai
-                         };
-
-            foreach (var item in listSP)
+            using (var db = new QuanLyCafeNew())
             {
-                Panel pnl = ClonePanel(pnlTheSanPham);
-
-                ((Label)pnl.Controls["lblTenSP"]).Text = item.TenDU;
-                ((Label)pnl.Controls["lblTenDanhMuc"]).Text = item.TenLoai;
-                ((Label)pnl.Controls["lblSizeDetail"]).Text = item.SizeSP;
-                ((Label)pnl.Controls["lblTonKhoCount"]).Text = item.TonKhoSP?.ToString() ?? "0";
-                ((Label)pnl.Controls["lblSLBanSP"]).Text = item.DaBanSP?.ToString() ?? "0";
-                ((Label)pnl.Controls["lblGia"]).Text = (item.DonGia ?? 0).ToString("N0") + " đ";
-                Label lblTrangThai = (Label)pnl.Controls["lblTrangThai"];
-                lblTrangThai.Text = item.TrangThaiSP ?? "Không xác định";
-                lblTrangThai.AutoSize = false;
-                lblTrangThai.TextAlign = ContentAlignment.MiddleCenter;
-                lblTrangThai.BackColor = item.TrangThaiSP == "Đang bán" ? Color.LightGreen : Color.LightCoral;
-                lblTrangThai.ForeColor = item.TrangThaiSP == "Đang bán" ? Color.DarkGreen : Color.DarkRed;
-
-                PictureBox pic = (PictureBox)pnl.Controls["pictureBox1"];
-                if (!string.IsNullOrEmpty(item.HinhAnh) && File.Exists(item.HinhAnh))
-                    pic.Image = Image.FromFile(item.HinhAnh);
-                else
-                    pic.Image = Properties.Resources.cafe;
-
-                Button btnEdit = (Button)pnl.Controls["btnEditSP"];
-                btnEdit.Click += (s, e) => EditSanPham(item.MaDU);
-
-                Button btnDelete = (Button)pnl.Controls["btnDelSP"];
-                btnDelete.Click += (s, e) => DeleteSanPham(item.MaDU);
-
-                Button btnPause = (Button)pnl.Controls["btnPauseSP"];
-                btnPause.Click += (s, e) => ToggleTrangThai(item.MaDU);
-
-                Button btnEye = (Button)pnl.Controls["btnEyeSP"];
-                if (item.TrangThaiSP == "Ẩn")
-                {
-                    btnEye.BackColor = Color.LightGray;
-                }
-                else
-                {
-                    btnEye.BackColor = Color.Transparent;
-                }
-                btnEye.Click += (s, e) => ToggleHidden(item.MaDU);
-                bool isHidden = item.TrangThaiSP == "Ẩn";
-                ApplyHiddenStyle(pnl, isHidden);
-
-                pnl.Visible = true;
-                fLayoutSanPham.Controls.Add(pnl);
-            }
-        }
-        private Panel ClonePanel(Panel original)
-        {
-            Panel clone = new Panel
-            {
-                Size = original.Size,
-                BorderStyle = original.BorderStyle,
-                BackColor = original.BackColor,
-                Margin = original.Margin,
-                Padding = original.Padding
-            };
-
-            foreach (Control ctrl in original.Controls)
-            {
-                Control copy = null;
-
-                if (ctrl is Label lbl)
-                {
-                    copy = new Label
+                var ds = db.DoUongs
+                    .Join(db.LoaiDoUongs, sp => sp.MaLoai, loai => loai.MaLoai, (sp, loai) => new
                     {
-                        Name = lbl.Name,
-                        Text = lbl.Text,
-                        Font = lbl.Font,
-                        ForeColor = lbl.ForeColor,
-                        BackColor = lbl.BackColor,
-                        AutoSize = lbl.AutoSize,
-                        Size = lbl.Size,
-                        Location = lbl.Location,
-                        TextAlign = lbl.TextAlign
-                    };
-                    copy.AutoSize = false;
-                }
-                else if (ctrl is PictureBox pic)
-                {
-                    copy = new PictureBox
+                        sp.MaDU,
+                        sp.TenDU,
+                        sp.SizeSP,
+                        sp.DonGia,
+                        sp.HinhAnh,
+                        sp.TonKhoSP,
+                        sp.DaBanSP,
+                        sp.TrangThaiSP,
+                        loai.MaLoai,
+                        loai.TenLoai
+                    })
+                    .ToList()
+                    .Select(sp => new
                     {
-                        Name = pic.Name,
-                        Size = pic.Size,
-                        Location = pic.Location,
-                        SizeMode = pic.SizeMode,
-                        Image = pic.Image, // Giữ lại hình gốc
-                        BorderStyle = pic.BorderStyle,
-                        BackColor = pic.BackColor
-                    };
-                }
-                else if (ctrl is Button btn)
+
+
+                        sp.MaDU,
+                        sp.TenDU,
+                        sp.SizeSP,
+                        sp.DonGia,
+                        sp.TonKhoSP,
+                        sp.DaBanSP,
+                        sp.TrangThaiSP,
+                        sp.TenLoai,
+                        sp.MaLoai,
+                        HinhAnh = (!string.IsNullOrEmpty(sp.HinhAnh) && File.Exists(sp.HinhAnh))
+                            ? Image.FromFile(sp.HinhAnh)
+                            : new Bitmap(1, 1)
+                    })
+                    .ToList();
+
+                databaseSP.DataSource = null;
+                databaseSP.AutoGenerateColumns = false;
+                databaseSP.DataSource = ds;
+
+                var colSize = databaseSP.Columns["colSize"] as DataGridViewComboBoxColumn;
+                if (colSize != null)
                 {
-                    copy = new Button
-                    {
-                        Name = btn.Name,
-                        Text = "",
-                        Font = btn.Font,
-                        Size = btn.Size,
-                        Location = btn.Location,
-                        BackColor = btn.BackColor,
-                        ForeColor = btn.ForeColor,
-                        FlatStyle = btn.FlatStyle,
-                        Image = btn.Image,
-                        BackgroundImage = btn.BackgroundImage,
-                        BackgroundImageLayout = btn.BackgroundImageLayout,
-                        ImageAlign = btn.ImageAlign,
-                        TextAlign = btn.TextAlign,
-                        Cursor = btn.Cursor
-                    };
-                    ((Button)copy).FlatAppearance.BorderSize = 0;
-                    ((Button)copy).FlatAppearance.MouseDownBackColor = Color.Transparent;
-                    ((Button)copy).FlatAppearance.MouseOverBackColor = Color.Transparent;
-                }
-                if (copy != null)
-                    clone.Controls.Add(copy);
-            }
-
-            return clone;
-        }
-        private void EditSanPham(string maDU)
-        {
-            frmEditSP frm = new frmEditSP(maDU);
-            frm.FormClosed += (s, e) => LoadSanPham();
-            frm.ShowDialog();
-        }
-
-        private void DeleteSanPham(string maDU)
-        {
-            if (MessageBox.Show("Xóa sản phẩm này?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
-            {
-                var sp = db.DoUongs.FirstOrDefault(x => x.MaDU == maDU);
-                if (sp != null)
-                {
-                    db.DoUongs.Remove(sp);
-                    db.SaveChanges();
-                    LoadSanPham();
+                    colSize.Items.Clear();
+                    colSize.Items.AddRange("S", "M", "L");
                 }
             }
         }
 
-        private void ToggleTrangThai(string maDU)
-        {
-            var sp = db.DoUongs.FirstOrDefault(x => x.MaDU == maDU);
-            if (sp != null)
-            {
-                sp.TrangThaiSP = sp.TrangThaiSP == "Đang bán" ? "Ngừng bán" : "Đang bán";
-                db.SaveChanges();
-                LoadSanPham();
-            }
-        }
-        private void ToggleHidden(string maDU)
-        {
-            var sp = db.DoUongs.FirstOrDefault(x => x.MaDU == maDU);
-            if (sp != null)
-            {
-                sp.TrangThaiSP = (sp.TrangThaiSP == "Ẩn") ? "Đang bán" : "Ẩn";
-                db.SaveChanges();
-                LoadSanPham();
-            }
-        }
 
         private void UC_QuanLySanPham_Load(object sender, EventArgs e)
         {
+            SetupDataGridView();
             LoadSanPham();
+
+            databaseSP.DataError += (s, ev) => { ev.ThrowException = false; };
         }
 
-        private void btnThemSanPham_Click(object sender, EventArgs e)
+        private void SetupDataGridView()
         {
-            frmAddSP frm = new frmAddSP();
-            frm.FormClosed += (s, ev) => LoadSanPham();
-            frm.ShowDialog();
-        }
-        private void ApplyHiddenStyle(Panel pnl, bool hidden)
-        {
-            foreach (Control c in pnl.Controls)
-            {
-                // Giữ nút eye luôn có thể click để bật lại
-                if (c.Name == "btnEyeSP")
-                {
-                    c.Enabled = true;
-                    continue;
-                }
+            databaseSP.AutoGenerateColumns = false;
 
-                // Các control khác bị disable để trông "mờ"
-                c.Enabled = !hidden;
-            }
-            if (hidden)
+            if (!(colImgSP is DataGridViewImageColumn))
             {
-                pnl.BackColor = Color.FromArgb(240, 240, 240);
-                foreach (Control c in pnl.Controls.OfType<Label>())
-                    c.ForeColor = Color.Gray;
+                DataGridViewImageColumn imgCol = new DataGridViewImageColumn();
+                imgCol.Name = "colImgSP";
+                imgCol.HeaderText = "Hình ảnh";
+                imgCol.ImageLayout = DataGridViewImageCellLayout.Zoom;
+                imgCol.DataPropertyName = "HinhAnh";
+                databaseSP.Columns.Add(imgCol);
             }
             else
             {
-                pnl.BackColor = pnlTheSanPham.BackColor;
-                foreach (Control c in pnl.Controls.OfType<Label>())
-                    c.ForeColor = Color.Black;
+                ((DataGridViewImageColumn)colImgSP).ImageLayout = DataGridViewImageCellLayout.Zoom;
+            }
+            colImgSP.DataPropertyName = "HinhAnh";
+            colMaSP.DataPropertyName = "MaDU";
+            colTenSP.DataPropertyName = "TenDU";
+            colMaLoai.DataPropertyName = "MaLoai";
+            colTenLoaiSP.DataPropertyName = "TenLoai";
+            colSize.DataPropertyName = "SizeSP";
+            colDonGia.DataPropertyName = "DonGia";
+            colTonKho.DataPropertyName = "TonKhoSP";
+            colDaBan.DataPropertyName = "DaBanSP";
+            colTrangThaiSP.DataPropertyName = "TrangThaiSP";
+
+            colSua.Text = "✎";
+            colSua.UseColumnTextForButtonValue = true;
+
+            colAn.Text = "👁";
+            colAn.UseColumnTextForButtonValue = true;
+
+            colXoa.Text = "🗑";
+            colXoa.UseColumnTextForButtonValue = true;
+        }
+
+        private void databaseSP_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0 || e.ColumnIndex < 0) return;
+            
+            string columnName = databaseSP.Columns[e.ColumnIndex].Name;
+            string maSP = databaseSP.Rows[e.RowIndex].Cells["colMaSP"].Value?.ToString();
+
+            if (string.IsNullOrEmpty(maSP)) return;
+
+            DataGridViewRow row = databaseSP.Rows[e.RowIndex];
+            bool isHidden = row.Tag != null && row.Tag.ToString() == "An";
+            if (columnName == "colAn")
+            {
+                //DataGridViewRow row = databaseSP.Rows[e.RowIndex];
+                if (!isHidden)
+                {
+                    row.DefaultCellStyle.BackColor = Color.LightGray;
+                    row.DefaultCellStyle.ForeColor = Color.DarkGray;
+                    row.Tag = "An";
+
+                    foreach (DataGridViewCell cell in row.Cells)
+                        cell.ReadOnly = true; // khóa toàn bộ cell
+
+                    row.Cells["colSua"].Style.BackColor = Color.DarkGray;
+                    row.Cells["colXoa"].Style.BackColor = Color.DarkGray;
+                    row.Cells["colAn"].ReadOnly = false; // cho phép bấm lại để bỏ ẩn
+
+                    MessageBox.Show("Sản phẩm đã được ẩn tạm.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                else
+                {
+                    
+                    row.DefaultCellStyle.BackColor = Color.White;
+                    row.DefaultCellStyle.ForeColor = Color.Black;
+                    row.Tag = null;
+
+                    foreach (DataGridViewCell cell in row.Cells)
+                    {
+                        cell.ReadOnly = false;
+                    }
+                    row.Cells["colSua"].Style.BackColor = Color.White;
+                    row.Cells["colXoa"].Style.BackColor = Color.White;
+                    MessageBox.Show("Đã bỏ ẩn sản phẩm.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+            }
+            else if (columnName == "colSua")
+            {
+                if(!isHidden)
+                {
+                    frmEditSP f = new frmEditSP(maSP);
+                    f.ShowDialog();
+                    LoadSanPham();
+                }
+                else
+                {
+                    MessageBox.Show("Sản phẩm này đang bị ẩn, không thể sửa.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+            else if (columnName == "colXoa")
+            {
+                if (!isHidden)
+                {
+                    frmEditSP f = new frmEditSP(maSP);
+                    f.ShowDialog();
+                    LoadSanPham();
+                }
+                if (databaseSP.Rows[e.RowIndex].Tag != null && databaseSP.Rows[e.RowIndex].Tag.ToString() == "An")
+                {
+                    MessageBox.Show("Không thể xóa khi sản phẩm đang bị ẩn!", "Cảnh báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+                if (MessageBox.Show("Bạn có chắc muốn xóa sản phẩm này?",
+                                    "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                {
+                    var sp = db.DoUongs.SingleOrDefault(x => x.MaDU == maSP);
+                    if (sp != null)
+                    {
+                        db.DoUongs.Remove(sp);
+                        db.SaveChanges();
+                        MessageBox.Show("Đã xóa sản phẩm!");
+                        LoadSanPham();
+                    }
+                }
+            }
+        }
+        private void btnThemSanPham_Click(object sender, EventArgs e)
+        {
+            frmAddSP frm = new frmAddSP();
+            frm.ShowDialog();
+            LoadSanPham();
+        }
+
+        private void cbBoxFillSP_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            LocSanPham();
+        }
+
+        private void txtSearchSP_TextChanged(object sender, EventArgs e)
+        {
+            LocSanPham();
+        }
+        private void LocSanPham()
+        {
+            string keyword = txtSearchSP.Text.Trim().ToLower();
+            string filter = cbBoxFillSP.SelectedItem?.ToString();
+
+            using (var db = new QuanLyCafeNew())
+            {
+                var ds = db.DoUongs
+                    .Join(db.LoaiDoUongs, sp => sp.MaLoai, loai => loai.MaLoai, (sp, loai) => new
+                    {
+                        sp.MaDU,
+                        sp.TenDU,
+                        sp.SizeSP,
+                        sp.DonGia,
+                        sp.TonKhoSP,
+                        sp.DaBanSP,
+                        sp.TrangThaiSP,
+                        loai.TenLoai,
+                        loai.MaLoai,
+                        sp.HinhAnh
+                    })
+                    .ToList()
+                    .Select(sp => new
+                    {
+                        sp.MaDU,
+                        sp.TenDU,
+                        sp.SizeSP,
+                        sp.DonGia,
+                        sp.TonKhoSP,
+                        sp.DaBanSP,
+                        sp.TrangThaiSP,
+                        sp.TenLoai,
+                        sp.MaLoai,
+                        HinhAnh = (!string.IsNullOrEmpty(sp.HinhAnh) && File.Exists(sp.HinhAnh))
+                            ? Image.FromFile(sp.HinhAnh)
+                            : new Bitmap(1, 1)
+                    })
+                    .ToList();
+
+                // Nếu có nhập từ khóa thì lọc theo loại được chọn
+                if (!string.IsNullOrEmpty(keyword))
+                {
+                    if (string.IsNullOrEmpty(filter) || filter == "Tất cả")
+                    {
+                        // Không lọc -> tìm trong tất cả các trường
+                        ds = ds.Where(x =>
+                            x.MaDU.ToLower().Contains(keyword) ||
+                            x.TenDU.ToLower().Contains(keyword) ||
+                            x.MaLoai.ToLower().Contains(keyword) ||
+                            x.TenLoai.ToLower().Contains(keyword) ||
+                            x.SizeSP.ToLower().Contains(keyword) ||
+                            x.TrangThaiSP.ToLower().Contains(keyword)
+                        ).ToList();
+                    }
+                    else if (filter == "Mã SP")
+                    {
+                        ds = ds.Where(x => x.MaDU.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Tên sản phẩm")
+                    {
+                        ds = ds.Where(x => x.TenDU.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Mã loại")
+                    {
+                        ds = ds.Where(x => x.MaLoai.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Loại sản phẩm")
+                    {
+                        ds = ds.Where(x => x.TenLoai.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Size")
+                    {
+                        ds = ds.Where(x => x.SizeSP.ToLower().Contains(keyword)).ToList();
+                    }
+                    else if (filter == "Trạng thái")
+                    {
+                        ds = ds.Where(x => x.TrangThaiSP.ToLower().Contains(keyword)).ToList();
+                    }
+                }
+
+                databaseSP.DataSource = null;
+                databaseSP.AutoGenerateColumns = false;
+                databaseSP.DataSource = ds;
+            }
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            PrintDataGridView();
+        }
+        private void PrintDataGridView()
+        {
+            // Lưu kích thước ban đầu
+            int height = databaseSP.Height;
+
+            // Tăng chiều cao để hiển thị toàn bộ hàng
+            databaseSP.Height = databaseSP.RowCount * databaseSP.RowTemplate.Height + databaseSP.ColumnHeadersHeight;
+
+            // Tạo bitmap chứa toàn bộ DataGridView
+            memoryImage = new Bitmap(databaseSP.Width, databaseSP.Height);
+            databaseSP.DrawToBitmap(memoryImage, new Rectangle(0, 0, databaseSP.Width, databaseSP.Height));
+
+            // Khôi phục lại chiều cao
+            databaseSP.Height = height;
+
+            // Mở hộp thoại in
+            PrintPreviewDialog printPreviewDialog = new PrintPreviewDialog();
+            PrintDocument printDocument = new PrintDocument();
+            printDocument.PrintPage += new PrintPageEventHandler(PrintDocument_PrintPage);
+            printPreviewDialog.Document = printDocument;
+            printPreviewDialog.ShowDialog();
+        }
+
+        private void PrintDocument_PrintPage(object sender, PrintPageEventArgs e)
+        {
+            // In bitmap ra trang giấy
+            e.Graphics.DrawImage(memoryImage, 0, 0);
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            DialogResult result = MessageBox.Show(
+                "Bạn có chắc muốn đăng xuất không?",
+                "Xác nhận",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (result == DialogResult.Yes)
+            {
+                Form parentForm = this.FindForm();
+
+                if (parentForm != null)
+                {
+                    parentForm.Hide();
+                    LuaChonDangNhap f = new LuaChonDangNhap();
+                    f.Show();
+                    f.FormClosed += (s, args) => parentForm.Close();
+                }
             }
         }
     }
