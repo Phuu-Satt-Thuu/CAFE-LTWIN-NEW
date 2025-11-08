@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
@@ -46,6 +46,8 @@
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.DirectoryServices" />
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Security" />
     <Reference Include="System.Xml.Linq" />
@@ -59,8 +61,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Ban.cs" />
-    <Compile Include="ChiTietHoaDon.cs" />
+    <Compile Include="CafeDataContext.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CafeDataContext.dbml</DependentUpon>
+    </Compile>
     <Compile Include="DangNhapNhanVien.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -73,16 +78,36 @@
     <Compile Include="DangNhapQuanLy.Designer.cs">
       <DependentUpon>DangNhapQuanLy.cs</DependentUpon>
     </Compile>
-    <Compile Include="DoUong.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
-    <Compile Include="HoaDon.cs" />
-    <Compile Include="KhachHang.cs" />
-    <Compile Include="LoaiDoUong.cs" />
+    <Compile Include="FormKhachHangEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKhachHangEdit.Designer.cs">
+      <DependentUpon>FormKhachHangEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVoucherB1G1Add.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVoucherB1G1Add.Designer.cs">
+      <DependentUpon>FormVoucherB1G1Add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVoucherAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVoucherAdd.Designer.cs">
+      <DependentUpon>FormVoucherAdd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVoucherB1G1Edit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVoucherB1G1Edit.Designer.cs">
+      <DependentUpon>FormVoucherB1G1Edit.cs</DependentUpon>
+    </Compile>
     <Compile Include="LuaChonDangNhap.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -95,22 +120,52 @@
     <Compile Include="Menu.Designer.cs">
       <DependentUpon>Menu.cs</DependentUpon>
     </Compile>
-    <Compile Include="NhanVien.cs" />
-    <Compile Include="PhieuGiamGia.cs" />
+    <Compile Include="MenuQL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuQL.Designer.cs">
+      <DependentUpon>MenuQL.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="QuanLyCafeNew.cs" />
+    <Compile Include="QLKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLKhachHang.Designer.cs">
+      <DependentUpon>QLKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLVoucher.Designer.cs">
+      <DependentUpon>QLVoucher.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="DangNhapNhanVien.resx">
       <DependentUpon>DangNhapNhanVien.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="DangNhapQuanLy.resx">
       <DependentUpon>DangNhapQuanLy.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormKhachHangEdit.resx">
+      <DependentUpon>FormKhachHangEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVoucherB1G1Add.resx">
+      <DependentUpon>FormVoucherB1G1Add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVoucherAdd.resx">
+      <DependentUpon>FormVoucherAdd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVoucherB1G1Edit.resx">
+      <DependentUpon>FormVoucherB1G1Edit.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="LuaChonDangNhap.resx">
       <DependentUpon>LuaChonDangNhap.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Menu.resx">
       <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuQL.resx">
+      <DependentUpon>MenuQL.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -122,6 +177,20 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="QLKhachHang.resx">
+      <DependentUpon>QLKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLVoucher.resx">
+      <DependentUpon>QLVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="CafeDataContext.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>CafeDataContext.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CafeDataContext.dbml.layout">
+      <DependentUpon>CafeDataContext.dbml</DependentUpon>
+    </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -141,6 +210,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\logocafe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

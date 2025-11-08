@@ -20,6 +20,7 @@ namespace QuanLyCafeNew
             try
             {
                 string connString = ConfigurationManager.ConnectionStrings["QuanLyCafeNew"].ConnectionString;
+                Console.WriteLine(connString);
                 using (SqlConnection conn = new SqlConnection(connString))
                 {
                     conn.Open();
@@ -30,6 +31,7 @@ namespace QuanLyCafeNew
             catch (Exception ex)
             {
                 MessageBox.Show("Kiểm tra kết nối trực tiếp THẤT BẠI: \n" + ex.Message);
+                Application.Exit();
             }
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);

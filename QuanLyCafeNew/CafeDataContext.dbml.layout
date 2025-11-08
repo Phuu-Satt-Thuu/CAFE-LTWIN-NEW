@@ -1,0 +1,247 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 14.25, 17.125" name="CafeDataContext">
+  <DataContextMoniker Name="/QuanLyCafeLinqDataContext" />
+  <nestedChildShapes>
+    <classShape Id="56dd2125-67fc-4f1c-8e9f-f32692e73027" absoluteBounds="6.25, 4, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ApMaVC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5fd8bca5-69d8-44f1-b9fa-6df0932c0025" absoluteBounds="6.265, 4.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c44811e6-3676-4013-80a4-00a997f9d29a" absoluteBounds="6.25, 10.125, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/XuatKho" />
+      <nestedChildShapes>
+        <elementListCompartment Id="59fa22fa-6f31-489e-aa63-2a8697b96068" absoluteBounds="6.265, 10.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="91720794-2660-4edd-b0af-8294609a7cf6" absoluteBounds="3.5, 14.875, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ChamCong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a2a5b52f-4da5-44cc-a6ab-c2e6fa1dcb1d" absoluteBounds="3.515, 15.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ceb8c5e9-d91e-42d9-bc3c-478e15cf98fe" absoluteBounds="12, 6.625, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ChiTietHD" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1ea98d41-b1ad-4ffa-a284-c0d8a46ce98c" absoluteBounds="12.015, 7.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="24235742-bd1f-48b2-9b9c-5d4edd8e1539" absoluteBounds="12, 3.625, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ChiTietNhapKho" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e033c6df-cf20-4f04-8535-f28e826d606b" absoluteBounds="12.015, 4.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="42cf36a3-5142-4473-8d20-d12773b85dcc" absoluteBounds="9, 5.375, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ChiTietVC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d40cb659-fccc-4dde-9bf9-6624fd65b353" absoluteBounds="9.015, 5.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="814d23d9-e610-455b-9dfc-f703b6e20b02" absoluteBounds="9, 7.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/ChiTietXuatKho" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c7a767b8-a5fe-4a3b-8c83-cfbf23caeecf" absoluteBounds="9.015, 8.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ea70fdf0-6b3d-42ef-b7ff-45fd145ba749" absoluteBounds="3.5, 11.625, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/HoaDon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="903f6c32-024f-4dc5-b150-5141ca23ae91" absoluteBounds="3.515, 12.085, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fdbbcd1a-9ac2-403a-bb6a-447f7ad19d52" absoluteBounds="3.5, 1.125, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/KichCo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="087b715a-bf39-4e57-8c6f-8170b835d4f3" absoluteBounds="3.515, 1.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b321022e-c1b0-4e70-81a8-b59956c2409f" absoluteBounds="0.75, 4.125, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/KieuVC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a7665179-c25f-4ac4-8277-fba085f30178" absoluteBounds="0.765, 4.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d85a2112-8c86-4a0b-ac2c-62426fc6229b" absoluteBounds="0.75, 10, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/KhachHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9ab318af-14b3-440e-ac0f-234da9ae3b08" absoluteBounds="0.765, 10.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="eb3ade84-9958-45c4-b5a2-632a94d9d458" absoluteBounds="0.75, 7.125, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/LoaiSP" />
+      <nestedChildShapes>
+        <elementListCompartment Id="71d41a08-ba86-4a4d-93bb-5663b2391c22" absoluteBounds="0.765, 7.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="29804063-6c03-4e48-b13d-90b5fae3c790" absoluteBounds="0.75, 12.25, 2, 3.1170068359375023">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/NguoiDung" />
+      <nestedChildShapes>
+        <elementListCompartment Id="47161fa8-c6e0-41af-aef9-6d142631ccb0" absoluteBounds="0.765, 12.71, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="316b471a-ed1e-43fc-9207-5eb071ccc41b" absoluteBounds="6.5, 1.125, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/NhaCungCap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fbe0c61b-ddc6-4f3f-87e1-4606b25ba58f" absoluteBounds="6.515, 1.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="378da5d8-6e36-4b59-b7a0-7dcdba82aecb" absoluteBounds="9.25, 1, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/NhapKho" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5b0c1323-90ac-440b-8b10-d740d3b03048" absoluteBounds="9.265, 1.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8bee8d74-dbed-4956-adae-6ef0c7144ac8" absoluteBounds="3.5, 6.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/SanPham" />
+      <nestedChildShapes>
+        <elementListCompartment Id="46da5f04-6b92-4c20-8af3-ea2bd910a19e" absoluteBounds="3.515, 7.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" absoluteBounds="6.25, 6.625, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/SanPhamKichCo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fdbc5c57-8b7e-4fab-ae03-88b17bc47c53" absoluteBounds="6.265, 7.085, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3640dd23-7453-4be3-a570-8e79d60c8a4c" absoluteBounds="3.5, 3.375, 2, 2.5401025390625005">
+      <DataClassMoniker Name="/QuanLyCafeLinqDataContext/Voucher" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fa73c476-11d0-42cb-9333-c44454346c7e" absoluteBounds="3.515, 3.835, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(8.25 : 10.7219962565104); (10 : 10.7219962565104); (10 : 9.45359537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/XuatKho/XuatKho_ChiTietXuatKho" />
+      <nodes>
+        <classShapeMoniker Id="c44811e6-3676-4013-80a4-00a997f9d29a" />
+        <classShapeMoniker Id="814d23d9-e610-455b-9dfc-f703b6e20b02" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 11.625); (5.875 : 11.25); (5.875 : 4.69314697265625); (5.94791666666667 : 4.69314697265625 : JumpStart); (6.11458333333333 : 4.69314697265625 : JumpEnd); (6.25 : 4.69314697265625)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/HoaDon/HoaDon_ApMaVC" />
+      <nodes>
+        <classShapeMoniker Id="ea70fdf0-6b3d-42ef-b7ff-45fd145ba749" />
+        <classShapeMoniker Id="56dd2125-67fc-4f1c-8e9f-f32692e73027" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 12.7340023372396); (13 : 12.7340023372396); (13 : 8.5881982421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/HoaDon/HoaDon_ChiTietHD" />
+      <nodes>
+        <classShapeMoniker Id="ea70fdf0-6b3d-42ef-b7ff-45fd145ba749" />
+        <classShapeMoniker Id="ceb8c5e9-d91e-42d9-bc3c-478e15cf98fe" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 10.7892976888021); (4.4687475 : 10.7892976888021); (4.4687475 : 11.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/KhachHang/KhachHang_HoaDon" />
+      <nodes>
+        <classShapeMoniker Id="d85a2112-8c86-4a0b-ac2c-62426fc6229b" />
+        <classShapeMoniker Id="ea70fdf0-6b3d-42ef-b7ff-45fd145ba749" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 15.1210034179688); (3.5 : 15.1210034179688)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/NguoiDung/NguoiDung_ChamCong" />
+      <nodes>
+        <classShapeMoniker Id="29804063-6c03-4e48-b13d-90b5fae3c790" />
+        <classShapeMoniker Id="91720794-2660-4edd-b0af-8294609a7cf6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 13.0152498372396); (3.5 : 13.0152498372396)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/NguoiDung/NguoiDung_HoaDon" />
+      <nodes>
+        <classShapeMoniker Id="29804063-6c03-4e48-b13d-90b5fae3c790" />
+        <classShapeMoniker Id="ea70fdf0-6b3d-42ef-b7ff-45fd145ba749" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.15625 : 2.3862939453125); (11.15625 : 4.46875); (12 : 4.46875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/NhapKho/NhapKho_ChiTietNhapKho" />
+      <nodes>
+        <classShapeMoniker Id="378da5d8-6e36-4b59-b7a0-7dcdba82aecb" />
+        <classShapeMoniker Id="24235742-bd1f-48b2-9b9c-5d4edd8e1539" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 1.72199625651042); (9.25 : 1.72199625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/NhaCungCap/NhaCungCap_NhapKho" />
+      <nodes>
+        <classShapeMoniker Id="316b471a-ed1e-43fc-9207-5eb071ccc41b" />
+        <classShapeMoniker Id="378da5d8-6e36-4b59-b7a0-7dcdba82aecb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 7.72199625651042); (3.5 : 7.72199625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/LoaiSP/LoaiSP_SanPham" />
+      <nodes>
+        <classShapeMoniker Id="eb3ade84-9958-45c4-b5a2-632a94d9d458" />
+        <classShapeMoniker Id="8bee8d74-dbed-4956-adae-6ef0c7144ac8" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 7.31814697265625); (12 : 7.31814697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/SanPhamKichCo/SanPhamKichCo_ChiTietHD" />
+      <nodes>
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+        <classShapeMoniker Id="ceb8c5e9-d91e-42d9-bc3c-478e15cf98fe" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 6.65422976923077); (8.6875 : 6.21672976923077); (8.6875 : 4.9218775); (12 : 4.9218775)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/SanPhamKichCo/SanPhamKichCo_ChiTietNhapKho" />
+      <nodes>
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+        <classShapeMoniker Id="24235742-bd1f-48b2-9b9c-5d4edd8e1539" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 6.65884515384615); (8.5 : 6.40884515384615); (8.5 : 7.2612939453125); (9 : 6.7612939453125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/SanPhamKichCo/SanPhamKichCo_ChiTietVC" />
+      <nodes>
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+        <classShapeMoniker Id="42cf36a3-5142-4473-8d20-d12773b85dcc" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 8.32774983723958); (9 : 8.32774983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/SanPhamKichCo/SanPhamKichCo_ChiTietXuatKho" />
+      <nodes>
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+        <classShapeMoniker Id="814d23d9-e610-455b-9dfc-f703b6e20b02" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.2868455607472); (6.03125 : 2.8180955607472); (6.03125 : 7.70274983723958); (6.25 : 7.70274983723958)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/KichCo/KichCo_SanPhamKichCo" />
+      <nodes>
+        <classShapeMoniker Id="fdbbcd1a-9ac2-403a-bb6a-447f7ad19d52" />
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 7.22637491861979); (5.79166666666667 : 7.22637491861979 : JumpStart); (6.11458333333333 : 7.22637491861979 : JumpEnd); (6.25 : 7.22637491861979)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/SanPham/SanPham_SanPhamKichCo" />
+      <nodes>
+        <classShapeMoniker Id="8bee8d74-dbed-4956-adae-6ef0c7144ac8" />
+        <classShapeMoniker Id="315e30b6-5e4a-46b8-809a-139c855f7e5e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 4.28407348632813); (5.94791666666667 : 4.28407348632812 : JumpStart); (6.11458333333333 : 4.28407348632813 : JumpEnd); (6.25 : 4.28407348632813)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/Voucher/Voucher_ApMaVC" />
+      <nodes>
+        <classShapeMoniker Id="3640dd23-7453-4be3-a570-8e79d60c8a4c" />
+        <classShapeMoniker Id="56dd2125-67fc-4f1c-8e9f-f32692e73027" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.6819482421875); (5.79166666666667 : 5.6819482421875 : JumpStart); (6.11458333333333 : 5.6819482421875 : JumpEnd); (8.60416666666667 : 5.6819482421875 : JumpStart); (8.77083333333333 : 5.6819482421875 : JumpEnd); (9 : 5.6819482421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/Voucher/Voucher_ChiTietVC" />
+      <nodes>
+        <classShapeMoniker Id="3640dd23-7453-4be3-a570-8e79d60c8a4c" />
+        <classShapeMoniker Id="42cf36a3-5142-4473-8d20-d12773b85dcc" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 4.72199625651042); (3.04166666666667 : 4.72199625651042 : JumpStart); (3.20833333333333 : 4.72199625651042 : JumpEnd); (3.5 : 4.72199625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/KieuVC/KieuVC_Voucher" />
+      <nodes>
+        <classShapeMoniker Id="b321022e-c1b0-4e70-81a8-b59956c2409f" />
+        <classShapeMoniker Id="3640dd23-7453-4be3-a570-8e79d60c8a4c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 7.12591745577925); (3.125 : 6.75091745577925); (3.125 : 4.01724612825521); (3.5 : 4.01724612825521)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCafeLinqDataContext/LoaiSP/LoaiSP_Voucher" />
+      <nodes>
+        <classShapeMoniker Id="eb3ade84-9958-45c4-b5a2-632a94d9d458" />
+        <classShapeMoniker Id="3640dd23-7453-4be3-a570-8e79d60c8a4c" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

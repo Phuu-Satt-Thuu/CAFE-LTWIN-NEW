@@ -14,8 +14,9 @@ CREATE TABLE NhanVien
 	ChucVu NVARCHAR(50)
 )
 GO
-INSERT INTO NhanVien(MaNV,TenNV) VALUES('ADMIN','ADMIN')
-GO
+delete NhanVien;
+INSERT INTO NhanVien(MaNV, TenNV, MatKhau, ChucVu) VALUES('admin', 'Thanh Trà', 'admin', 'quan_ly')
+	select * from NhanVien;
 
 CREATE TABLE Ban
 (
@@ -106,3 +107,14 @@ CREATE TABLE ChiTietHoaDon
     PRIMARY KEY (MaHD, MaDU)
 )
 GO
+
+CREATE TABLE PhieuGiamGia_Buy1Get1
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    MaPhieu   VARCHAR(32) NOT NULL 
+        REFERENCES PhieuGiamGia(MaPhieu) ON DELETE CASCADE,
+    MaDU_Mua  VARCHAR(32) NOT NULL 
+        REFERENCES DoUong(MaDU),
+    MaDU_Tang VARCHAR(32) NOT NULL 
+        REFERENCES DoUong(MaDU)
+);
